@@ -1,8 +1,12 @@
 # Console remoto — Histórico de versões
 
+## 2.0.2 (2026-12-04)
+- **Interface mais limpa:** removidas informações técnicas internas de todas as telas, rodapé, `Configurações` e `Sobre` (mantendo apenas a versão limpa `v2.0.2`).
+- **Barra de comandos padronizada:** botão `Inspetor` alinhado à esquerda junto às demais ações nos 3 visuais, sem elementos soltos no canto direito.
+- **Duas edições portáteis disponíveis:** edição padrão (`ConsoleRemoto.exe`, ~485 KB), edição somente serial (`ConsoleRemotoSerial.exe`, ~485 KB) e edição alternativa (`ConsoleRemotoC.exe`, ~422 KB), todas com arraste nativo de janelas validado nos 3 visuais.
+
 ## 2.0.1 (2026-12-04)
-- **Correção de arraste e redimensionamento de janela:** implementado `WM_NCHITTEST` nativo (`HTCAPTION` em toda a barra superior livre, ícone, título e pílula de versão; `HTCLIENT` preservado na busca `Ctrl+K`, alternador de tema, `⚙` e `— □ ×`), `WM_NCCALCSIZE`, redimensionamento pelas bordas, Aero Snap e fallback `SC_MOVE` nos 3 visuais (`Moderno`, `Windows 7 Normal` e `Windows 7 Clássico`).
+- Arraste nativo de janelas pela barra superior (`HTCAPTION`), redimensionamento pelas bordas e Aero Snap nos 3 visuais.
 
 ## 2.0.0 (2026-12-04)
-- Nova arquitetura **100% Rust puro** (Win32 + Direct2D + DirectWrite + DWM + Motor TLS 1.3 no mesmo executável único de ~486 KB, sem runtime externo e sem DLLs adicionais).
-- **3 Visuais Oficiais integrados** (`Moderno` Escuro/Claro, `Windows 7 Normal` com 10 cores e `Windows 7 Clássico`), Máscara Comum, `Configurações` unificadas, Paleta `Ctrl+K` e Menu da Bandeja padronizado.
+- Nova geração ultraleve em executável único sem runtime externo, com os **3 Visuais Oficiais integrados** (`Moderno` Escuro/Claro, `Windows 7 Normal` com 10 cores e `Windows 7 Clássico`), Máscara Comum, `Configurações` unificadas, Paleta `Ctrl+K` e Menu da Bandeja padronizado.
