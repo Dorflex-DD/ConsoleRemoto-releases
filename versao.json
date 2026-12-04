@@ -1,14 +1,14 @@
 {
-  "versao": "2.0.2",
+  "versao": "2.0.3",
   "data": "2026-12-04",
   "minima": "1.0.0",
-  "pacote": "ConsoleRemoto_v2.0.2_executavel_sem-runtime.zip",
-  "pacote_serial": "ConsoleRemoto_v2.0.2_serial_executavel_sem-runtime.zip",
-  "pacote_c": "ConsoleRemoto_v2.0.2_c-puro_executavel_sem-runtime.zip",
-  "instalador": "ConsoleRemoto_v2.0.2_instalador_sem-runtime.msi",
-  "url": "https://github.com/Dorflex-DD/ConsoleRemoto-releases/releases/download/v2.0.2/ConsoleRemoto_v2.0.2_executavel_sem-runtime.zip",
-  "url_serial": "https://github.com/Dorflex-DD/ConsoleRemoto-releases/releases/download/v2.0.2/ConsoleRemoto_v2.0.2_serial_executavel_sem-runtime.zip",
-  "url_c": "https://github.com/Dorflex-DD/ConsoleRemoto-releases/releases/download/v2.0.2/ConsoleRemoto_v2.0.2_c-puro_executavel_sem-runtime.zip",
-  "url_msi": "https://github.com/Dorflex-DD/ConsoleRemoto-releases/releases/download/v2.0.2/ConsoleRemoto_v2.0.2_instalador_sem-runtime.msi",
-  "changelog": "https://github.com/Dorflex-DD/ConsoleRemoto-releases/releases/download/v2.0.2/CHANGELOG.txt"
+  "pacote": "ConsoleRemoto_v2.0.3_executavel_sem-runtime.zip",
+  "pacote_serial": "ConsoleRemoto_v2.0.3_serial_executavel_sem-runtime.zip",
+  "pacote_c": "ConsoleRemoto_v2.0.3_c-puro_executavel_sem-runtime.zip",
+  "instalador": "ConsoleRemoto_v2.0.3_instalador_sem-runtime.msi",
+  "url": "https://github.com/Dorflex-DD/ConsoleRemoto-releases/releases/download/v2.0.3/ConsoleRemoto_v2.0.3_executavel_sem-runtime.zip",
+  "url_serial": "https://github.com/Dorflex-DD/ConsoleRemoto-releases/releases/download/v2.0.3/ConsoleRemoto_v2.0.3_serial_executavel_sem-runtime.zip",
+  "url_c": "https://github.com/Dorflex-DD/ConsoleRemoto-releases/releases/download/v2.0.3/ConsoleRemoto_v2.0.3_c-puro_executavel_sem-runtime.zip",
+  "url_msi": "https://github.com/Dorflex-DD/ConsoleRemoto-releases/releases/download/v2.0.3/ConsoleRemoto_v2.0.3_instalador_sem-runtime.msi",
+  "changelog": "https://github.com/Dorflex-DD/ConsoleRemoto-releases/releases/download/v2.0.3/CHANGELOG.txt"
 }
