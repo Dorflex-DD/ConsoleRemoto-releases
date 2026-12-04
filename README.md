@@ -5,7 +5,7 @@
 <h1 align="center">ConsoleRemoto</h1>
 
 <p align="center">
-  <a href="https://github.com/Dorflex-DD/ConsoleRemoto-releases/releases/latest"><img src="https://img.shields.io/badge/vers%C3%A3o-v1.6.12-0B5CAD" alt="Versão v1.6.12"></a>
+  <a href="https://github.com/Dorflex-DD/ConsoleRemoto-releases/releases/latest"><img src="https://img.shields.io/badge/vers%C3%A3o-v2.0.0-0B5CAD" alt="Versão v2.0.0"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20(x64)-0078D4" alt="Windows 10 e 11 x64">
   <img src="https://img.shields.io/badge/WinUI%203-.NET%2011%20Native%20AOT-512BD4" alt="WinUI 3 Native AOT">
   <img src="https://img.shields.io/badge/Motor-Rust%20Nativo-B7410E" alt="Motor em Rust">
@@ -116,13 +116,13 @@ Um **único executável portátil** trazendo os **3 visuais oficiais integrados*
 
 ## English
 
-**ConsoleRemoto (v1.6.12)** runs on **Windows 10 / 11 (x64)** using **WinUI 3 + .NET 11 Native AOT + a native Rust engine**, shipping all **three official themes in the same portable executable** (**Modern Fluent 2 Dark/Light**, **Windows 7 Basic**, and **Windows 7 Classic**). No separate .NET runtime installation is required, and updates + rollback are verified via **ECDSA P-256** (SHA256.txt.sig).
+**ConsoleRemoto (v2.0.0)** runs on **Windows 10 / 11 (x64)** using **WinUI 3 + .NET 11 Native AOT + a native Rust engine**, shipping all **three official themes in the same portable executable** (**Modern Fluent 2 Dark/Light**, **Windows 7 Basic**, and **Windows 7 Classic**). No separate .NET runtime installation is required, and updates + rollback are verified via **ECDSA P-256** (SHA256.txt.sig).
 
 ---
 
 ### Uso e Licença / License & Access
 
 Aplicativo proprietário. Uso permitido somente mediante autorização por escrito do autor.
-Para solicitar acesso ou autorização, envie um e-mail para **fabio.s91@icloud.com** informando **ConsoleRemoto** no assunto.
+Para solicitar acesso ou autorização, envie um e-mail para **fabio.s91@icloud.com** informando **$title** no assunto.
 
 © 2024-2026 Fabio Fernando Giacomelli. Todos os direitos reservados.
