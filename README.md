@@ -1,4 +1,4 @@
-# Console remoto `v2.0.0` (Windows)
+# Console remoto `v2.0.1` (Windows)
 
 Ponte segura da porta serial (**COM / USB-Serial**) e de equipamentos de rede (**SSH, Telnet e RDP**) do cliente para o técnico, com criptografia **TLS 1.3 obrigatória**, relé seguro pela internet sem abrir porta no roteador e autorização visual em tempo real.
 
@@ -13,10 +13,10 @@ Ponte segura da porta serial (**COM / USB-Serial**) e de equipamentos de rede (*
 
 ---
 
-## Downloads (`v2.0.0`)
-- **Instalador Windows (por usuário, sem admin):** `ConsoleRemoto_v2.0.0_instalador_sem-runtime.msi` (`776 KB`)
-- **Portátil completo (1 único `.exe`):** `ConsoleRemoto_v2.0.0_executavel_sem-runtime.zip` (`247,5 KB`)
-- **Portátil somente serial (1 único `.exe`):** `ConsoleRemoto_v2.0.0_serial_executavel_sem-runtime.zip` (`247,7 KB`)
+## Downloads (`v2.0.1`)
+- **Instalador Windows (por usuário, sem admin):** `ConsoleRemoto_v2.0.1_instalador_sem-runtime.msi`
+- **Portátil completo (1 único `.exe`):** `ConsoleRemoto_v2.0.1_executavel_sem-runtime.zip`
+- **Portátil somente serial (1 único `.exe`):** `ConsoleRemoto_v2.0.1_serial_executavel_sem-runtime.zip`
 - **Integridade e assinatura:** `SHA256.txt` + `SHA256.txt.sig` (`ECDSA P-256`) + `versao.json` + `CHANGELOG.txt`
 
 ---

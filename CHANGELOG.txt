@@ -1,12 +1,8 @@
 # Console remoto — Histórico de versões
 
+## 2.0.1 (2026-12-04)
+- **Correção de arraste e redimensionamento de janela:** implementado `WM_NCHITTEST` nativo (`HTCAPTION` em toda a barra superior livre, ícone, título e pílula de versão; `HTCLIENT` preservado na busca `Ctrl+K`, alternador de tema, `⚙` e `— □ ×`), `WM_NCCALCSIZE`, redimensionamento pelas bordas, Aero Snap e fallback `SC_MOVE` nos 3 visuais (`Moderno`, `Windows 7 Normal` e `Windows 7 Clássico`).
+
 ## 2.0.0 (2026-12-04)
-- Nova arquitetura **100% Rust puro** (Win32 + Direct2D + DirectWrite + DWM + Motor TLS 1.3 no mesmo executável único, sem runtime externo e sem DLLs adicionais).
-- Redução drástica de tamanho: de 43,86 MB (289 arquivos) para **~248 KB** no pacote portátil (executável único de 484,5 KB).
-- **3 Visuais Oficiais integrados** com troca imediata em `Configurações → Aparência`:
-  - **Moderno** (Windows 11 Fluent 2 / Carbon Pro — Escuro e Claro);
-  - **Windows 7 Normal** (moldura opaca com 10 cores selecionáveis e barra de menus tradicional);
-  - **Windows 7 Clássico** (relevo 3D `#D4D0C8` e cantos retos pixel-perfect).
-- **Máscara Comum e Configurações Unificadas:** barra superior de 36 px com busca global `Ctrl+K`, página `Aparência` com 3 cartões gráficos, `Windows e Bandeja`, `Atualizações` com verificação `ECDSA P-256`, `Backup e Dados` e `Sobre`.
-- Paleta de Comandos `Ctrl+K` (Spotlight) e Menu da Bandeja padronizado (`260 px`).
-- Edição completa (`ConsoleRemoto.exe`) e edição somente serial (`ConsoleRemotoSerial.exe`) mantidas com 95 testes unitários aprovados.
+- Nova arquitetura **100% Rust puro** (Win32 + Direct2D + DirectWrite + DWM + Motor TLS 1.3 no mesmo executável único de ~486 KB, sem runtime externo e sem DLLs adicionais).
+- **3 Visuais Oficiais integrados** (`Moderno` Escuro/Claro, `Windows 7 Normal` com 10 cores e `Windows 7 Clássico`), Máscara Comum, `Configurações` unificadas, Paleta `Ctrl+K` e Menu da Bandeja padronizado.
