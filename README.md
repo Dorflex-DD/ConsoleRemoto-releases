@@ -123,6 +123,6 @@ Um **único executável portátil** trazendo os **3 visuais oficiais integrados*
 ### Uso e Licença / License & Access
 
 Aplicativo proprietário. Uso permitido somente mediante autorização por escrito do autor.
-Para solicitar acesso ou autorização, envie um e-mail para **fabio.s91@icloud.com** informando **$title** no assunto.
+Para solicitar acesso ou autorização, envie um e-mail para **fabio.s91@icloud.com** informando **ConsoleRemoto** no assunto.
 
 © 2024-2026 Fabio Fernando Giacomelli. Todos os direitos reservados.
