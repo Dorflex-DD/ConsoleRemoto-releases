@@ -1,11 +1,10 @@
 # Console remoto — Histórico de versões
 
+## 2.0.4 (2026-12-04)
+- **Correção do ciclo de instalação/desinstalação `.msi`:** adicionado tratamento silencioso das flags `--ligar-inicio` e `--remover-tudo` nas edições Rust e C puro para concluir upgrades e desinstalações instantaneamente sem travar e preservando 100% dos dados em `Dados\` e `settings.json`.
+
 ## 2.0.3 (2026-12-04)
-- **Botão direito completo nas duas edições:** menu de contexto funcional com cópia rápida de endereço e código, iniciar/parar servidor, atualizar portas COM e abrir Configurações, além de menu completo da bandeja no clique direito do ícone ao lado do relógio.
-- Validado em todos os 3 visuais (`Moderno`, `Windows 7 Normal` e `Windows 7 Clássico`) com arraste nativo de janelas e interface 100% limpa.
+- Botão direito completo nas duas edições (`WM_RBUTTONUP`, `WM_CONTEXTMENU` e menu da bandeja) validado nos 3 visuais.
 
 ## 2.0.2 (2026-12-04)
-- Interface 100% limpa (apenas versão `v2.0.2`), barra de comandos alinhada à esquerda e entrega nas duas edições portáteis (`ConsoleRemoto.exe`, `ConsoleRemotoSerial.exe` e `ConsoleRemotoC.exe`).
-
-## 2.0.1 (2026-12-04)
-- Arraste nativo de janelas pela barra superior (`HTCAPTION`), redimensionamento pelas bordas e Aero Snap nos 3 visuais.
+- Interface 100% limpa (apenas versão), barra de comandos alinhada à esquerda e entrega nas duas edições portáteis (`ConsoleRemoto.exe`, `ConsoleRemotoSerial.exe` e `ConsoleRemotoC.exe`).
