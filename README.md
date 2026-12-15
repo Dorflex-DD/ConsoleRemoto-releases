@@ -1,26 +1,21 @@
-# Console remoto `v2.0.4` (Windows)
+# Console Remoto para Windows
 
-Ponte segura da porta serial (**COM / USB-Serial**) e de equipamentos de rede (**SSH, Telnet e RDP**) do cliente para o técnico, com criptografia **TLS 1.3 obrigatória**, relé seguro pela internet sem abrir porta no roteador e autorização visual em tempo real.
+Com o Console Remoto, o técnico usa o TCPExec para acessar um equipamento conectado ao computador do cliente ou disponível na rede local. O cliente escolhe o que compartilhar e autoriza um acesso por vez.
 
-## Novidades da linha `2.0.0`
-- **100% Rust puro (Win32 + Direct2D + DirectWrite + DWM):** interface e motor TLS 1.3 compilados no **mesmo executável único de ~485 KB** (`~248 KB` no `.zip`), sem runtime externo e sem DLLs adicionais.
-- **3 Visuais Oficiais integrados** com troca imediata em **Configurações → Aparência**:
-  - **Moderno** (Windows 11 Fluent 2 / Carbon Pro — Escuro e Claro);
-  - **Windows 7 Normal** (moldura opaca em 10 cores selecionáveis e barra de menus tradicional);
-  - **Windows 7 Clássico** (relevo 3D `#D4D0C8` e cantos retos pixel-perfect).
-- **Máscara Comum e Configurações Unificadas:** busca global (`Ctrl+K`), barra superior de `36 px`, página `Aparência` com 3 cartões gráficos, `Windows e Bandeja`, `Atualizações` com assinatura **`ECDSA P-256`** e `Backup e Dados`.
-- **Duas edições:** completa (`ConsoleRemoto.exe`) e somente serial (`ConsoleRemotoSerial.exe`).
+## Qual edição usar?
 
----
+- **Completa** — use ConsoleRemoto.exe para compartilhar uma porta serial (COM ou USB-serial) ou uma conexão SSH, Telnet ou RDP.
+- **Somente serial** — use ConsoleRemotoSerial.exe quando o atendimento exigir apenas o cabo de console.
 
-## Downloads (`v2.0.4`)
-- **Instalador Windows (por usuário, sem admin):** `ConsoleRemoto_v2.0.4_instalador_sem-runtime.msi`
-- **Portátil completo (1 único `.exe`):** `ConsoleRemoto_v2.0.4_executavel_sem-runtime.zip`
-- **Portátil somente serial (1 único `.exe`):** `ConsoleRemoto_v2.0.4_serial_executavel_sem-runtime.zip`
-- **Portátil edição C (1 único `.exe`):** `ConsoleRemoto_v2.0.4_c-puro_executavel_sem-runtime.zip`
-- **Integridade e assinatura:** `SHA256.txt` + `SHA256.txt.sig` (`ECDSA P-256`) + `versao.json` + `CHANGELOG.txt`
+## Como iniciar o atendimento
 
----
+1. Abra o executável portátil no Windows 10 ou 11 de 64 bits. O cliente não precisa instalar o programa.
+2. Selecione a porta serial ou informe o equipamento da rede que o técnico precisa acessar.
+3. Confira a solicitação antes de autorizar o acesso. Para consultar a ajuda, pressione F1.
+
+## Versão e arquivos
+
+O [manifesto de versão](versao.json) registra a v2.0.4. Consulte o [histórico de alterações](CHANGELOG.txt) e os [códigos de verificação](SHA256.txt). A disponibilidade dos pacotes pode variar entre os repositórios.
 
 ## Galeria real (`v2.0.0` — Os 3 Visuais Integrados)
 
