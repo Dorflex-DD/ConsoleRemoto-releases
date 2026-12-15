@@ -1,10 +1,9 @@
-# Console remoto — Histórico de versões
+Console Remoto v2.0.5 — 15/12/2026
 
-## 2.0.4 (2026-12-04)
-- **Correção do ciclo de instalação/desinstalação `.msi`:** adicionado tratamento silencioso das flags `--ligar-inicio` e `--remover-tudo` nas edições Rust e C puro para concluir upgrades e desinstalações instantaneamente sem travar e preservando 100% dos dados em `Dados\` e `settings.json`.
+• Interface clássica do Windows em português, sem instalação do .NET.
+• Cadastro de portas seriais e destinos SSH, Telnet e RDP.
+• Acesso sujeito à confirmação local. Parar o servidor encerra as autorizações.
+• Seleção explícita de equipamentos e indicação de uso baseada nas conexões reais.
+• Registro da Central com chave configurada e validação do certificado remoto pelo Windows.
 
-## 2.0.3 (2026-12-04)
-- Botão direito completo nas duas edições (`WM_RBUTTONUP`, `WM_CONTEXTMENU` e menu da bandeja) validado nos 3 visuais.
-
-## 2.0.2 (2026-12-04)
-- Interface 100% limpa (apenas versão), barra de comandos alinhada à esquerda e entrega nas duas edições portáteis (`ConsoleRemoto.exe`, `ConsoleRemotoSerial.exe` e `ConsoleRemotoC.exe`).
+O ZIP inclui as edições completa e Serial. Extraia a edição desejada em uma pasta nova. As configurações antigas não são importadas. Para guardar os cadastros, use Arquivo > Salvar preferências. Os equipamentos voltam desmarcados.

@@ -1,42 +1,31 @@
 # Console Remoto para Windows
 
-Com o Console Remoto, o técnico usa o TCPExec para acessar um equipamento conectado ao computador do cliente ou disponível na rede local. O cliente escolhe o que compartilhar e autoriza um acesso por vez.
+Compartilhe uma porta serial ou um equipamento de rede com o técnico pelo TCPExec. Você escolhe os equipamentos e confirma o pedido de acesso no seu computador.
 
-## Qual edição usar?
+**[Baixar a versão portátil v2.0.5](https://github.com/Dorflex-DD/ConsoleRemoto-releases/releases/download/v2.0.5/ConsoleRemoto_v2.0.5_executavel_sem-runtime.zip)** · [Download pelo GitLab](https://gitlab.com/fabioffg/ConsoleRemoto/-/releases/v2.0.5/downloads/ConsoleRemoto_v2.0.5_executavel_sem-runtime.zip) · [Novidades](CHANGELOG.txt) · [Verificar o arquivo](SHA256.txt)
 
-- **Completa** — use ConsoleRemoto.exe para compartilhar uma porta serial (COM ou USB-serial) ou uma conexão SSH, Telnet ou RDP.
-- **Somente serial** — use ConsoleRemotoSerial.exe quando o atendimento exigir apenas o cabo de console.
+Windows 10 e 11 de 64 bits. O programa funciona sem instalação e sem .NET. O uso requer [autorização escrita do titular](LICENSE).
 
-## Como iniciar o atendimento
+![Janela do Console Remoto com equipamento de laboratório local](telas/console-remoto-2.0.5.png)
 
-1. Abra o executável portátil no Windows 10 ou 11 de 64 bits. O cliente não precisa instalar o programa.
-2. Selecione a porta serial ou informe o equipamento da rede que o técnico precisa acessar.
-3. Confira a solicitação antes de autorizar o acesso. Para consultar a ajuda, pressione F1.
+## Qual arquivo abrir?
 
-## Versão e arquivos
+Extraia o ZIP em uma pasta nova. As duas edições estão no mesmo pacote.
 
-O [manifesto de versão](versao.json) registra a v2.0.4. Consulte o [histórico de alterações](CHANGELOG.txt) e os [códigos de verificação](SHA256.txt). A disponibilidade dos pacotes pode variar entre os repositórios.
+| Executável | Quando usar |
+| --- | --- |
+| `ConsoleRemoto.exe` | Para porta serial, SSH, Telnet ou RDP |
+| `ConsoleRemotoSerial.exe` | Para atendimento apenas pelo cabo de console |
 
-## Galeria real (`v2.0.0` — Os 3 Visuais Integrados)
+## Iniciar um atendimento
 
-### Moderno — Escuro
-![Moderno Escuro](telas/v200-moderno-escuro-painel.png)
+1. Em **Escutar em**, selecione o endereço da interface desejada. O padrão `127.0.0.1` aceita apenas conexões deste computador.
+2. Clique em **Adicionar**, informe o destino e marque os equipamentos que deseja compartilhar.
+3. Clique em **Iniciar servidor**. Envie o endereço e o código apenas ao técnico de confiança.
+4. Confira a origem do pedido antes de autorizar. Ao terminar, clique em **Parar servidor** para encerrar o acesso e cancelar as autorizações.
 
-### Moderno — Claro
-![Moderno Claro](telas/v200-moderno-claro-painel.png)
+**Arquivo > Salvar preferências** guarda os cadastros no perfil do Windows. A lista reabre desmarcada. A versão atual não importa as configurações antigas. Pressione **F1** para consultar a ajuda.
 
-### Windows 7 Normal (Basic)
-![Windows 7 Normal](telas/v200-w7-normal-painel.png)
+Para usar uma Central remota, configure a chave de registro no cliente e no servidor. Use um certificado confiável para o nome da Central. O pacote contém apenas os aplicativos do cliente.
 
-### Windows 7 Clássico
-![Windows 7 Classico](telas/v200-w7-classico-painel.png)
-
-### Configurações Unificadas (`Aparência`) e Paleta `Ctrl+K`
-![Configuracoes Aparencia - Moderno](telas/v200-moderno-config-aparencia.png)
-![Configuracoes Aparencia - W7 Normal](telas/v200-w7-normal-config-aparencia.png)
-![Paleta Ctrl+K](telas/v200-moderno-paleta.png)
-![Menu da Bandeja](telas/v200-moderno-tray.png)
-
----
-
-*Fabio Fernando Giacomelli © 2024–2026 — Todos os direitos reservados.*
+© 2024–2026 Fabio Fernando Giacomelli. Todos os direitos reservados.
