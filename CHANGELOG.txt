@@ -1,9 +1,9 @@
-Console Remoto v2.0.5 — 15/12/2026
+Console Remoto v2.0.6 — 18/12/2026
 
-• Interface clássica do Windows em português, sem instalação do .NET.
-• Cadastro de portas seriais e destinos SSH, Telnet e RDP.
-• Acesso sujeito à confirmação local. Parar o servidor encerra as autorizações.
-• Seleção explícita de equipamentos e indicação de uso baseada nas conexões reais.
-• Registro da Central com chave configurada e validação do certificado remoto pelo Windows.
+• Janela clássica sem barra lateral, com endereço e código visíveis nas duas edições.
+• A opção Pela internet volta a obter o endereço automaticamente quando não há servidor próprio configurado.
+• Copiar endereço e código reúne os dados do atendimento em um único botão.
+• Ver console permite acompanhar sessões de texto em modo somente leitura quando o técnico usa uma versão compatível e libera a visualização.
+• Atualizações de bibliotecas e ajustes na confirmação de acesso e na reconexão.
 
-O ZIP inclui as edições completa e Serial. Extraia a edição desejada em uma pasta nova. As configurações antigas não são importadas. Para guardar os cadastros, use Arquivo > Salvar preferências. Os equipamentos voltam desmarcados.
+Extraia o ZIP em uma pasta nova. Abra ConsoleRemoto.exe para a edição completa ou ConsoleRemotoSerial.exe para usar apenas portas seriais.
