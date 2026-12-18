@@ -1,9 +1,8 @@
-Console Remoto v2.0.6 — 18/12/2026
+Console Remoto v2.0.7 — 18/12/2026
 
-• Janela clássica sem barra lateral, com endereço e código visíveis nas duas edições.
-• A opção Pela internet volta a obter o endereço automaticamente quando não há servidor próprio configurado.
-• Copiar endereço e código reúne os dados do atendimento em um único botão.
-• Ver console permite acompanhar sessões de texto em modo somente leitura quando o técnico usa uma versão compatível e libera a visualização.
-• Atualizações de bibliotecas e ajustes na confirmação de acesso e na reconexão.
+• As edições Completa e Serial agora permitem escolher bore.pub, Pinggy ou Central própria em Pela internet. O aplicativo não troca de serviço por conta própria.
+• O Pinggy gratuito oferece sessões de até 60 minutos. Para obter outro endereço, pare e inicie o servidor e copie os dados novamente.
+• Escutar em atualiza a lista de endereços ao abrir e informa quantos IPs de rede estão disponíveis.
+• A janela usa as cores do Windows e mostra avisos nos campos de endereço e código antes de iniciar.
 
-Extraia o ZIP em uma pasta nova. Abra ConsoleRemoto.exe para a edição completa ou ConsoleRemotoSerial.exe para usar apenas portas seriais.
+Extraia o ZIP em uma pasta nova. Abra ConsoleRemoto.exe para a edição completa ou ConsoleRemotoSerial.exe para usar apenas portas seriais. O Pinggy é opcional e requer o recurso Cliente OpenSSH do Windows. A disponibilidade dos serviços públicos depende de terceiros.
