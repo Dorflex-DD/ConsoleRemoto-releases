@@ -1,1 +1,1 @@
-2cfe5d6e9b2adbe9df696819232d99be6f66631e4e26f7ab043ef3cbb5b1580b  ConsoleRemoto_v2.0.8_executavel_sem-runtime.zip
+52152d7d7b7971b461fae35c9ce8181294d75d439d8f15150024cd798a66775c  ConsoleRemoto_v2.0.9_executavel_sem-runtime.zip

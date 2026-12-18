@@ -1,7 +1,5 @@
-Console Remoto v2.0.8 — 18/12/2026
+Console Remoto v2.0.9 — 18/12/2026
 
-• A janela compacta mantém os campos de acesso visíveis nas edições Completa e Serial.
-• Atividade mostra o endereço e o código durante a sessão. Ao parar o servidor, essa linha desaparece.
-• O Console confirma a conexão TLS e mostra o IP de origem quando disponível.
+Atualizamos a biblioteca block-buffer de 0.12.2 para 0.12.3 nas edições Completa e Serial. A tela e o procedimento de acesso permanecem iguais.
 
-Extraia o ZIP em uma pasta nova. Abra ConsoleRemoto.exe para a edição completa ou ConsoleRemotoSerial.exe para usar apenas portas seriais. Evite compartilhar capturas com o código de acesso visível.
+Extraia o ZIP em uma pasta nova. Abra ConsoleRemoto.exe para a edição completa ou ConsoleRemotoSerial.exe para usar apenas portas seriais.

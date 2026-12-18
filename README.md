@@ -2,15 +2,15 @@
 
 Compartilhe uma porta serial ou um equipamento de rede com o técnico pelo TCPExec. Você escolhe os equipamentos e confirma o pedido de acesso no seu computador.
 
-**[Baixar a versão portátil v2.0.8](https://github.com/Dorflex-DD/ConsoleRemoto-releases/releases/download/v2.0.8/ConsoleRemoto_v2.0.8_executavel_sem-runtime.zip)** · [Download pelo GitLab](https://gitlab.com/fabioffg/ConsoleRemoto/-/releases/v2.0.8/downloads/ConsoleRemoto_v2.0.8_executavel_sem-runtime.zip) · [Novidades](CHANGELOG.txt) · [Verificar o arquivo](SHA256.txt)
+**[Baixar a versão portátil v2.0.9](https://github.com/Dorflex-DD/ConsoleRemoto-releases/releases/download/v2.0.9/ConsoleRemoto_v2.0.9_executavel_sem-runtime.zip)** · [Download pelo GitLab](https://gitlab.com/fabioffg/ConsoleRemoto/-/releases/v2.0.9/downloads/ConsoleRemoto_v2.0.9_executavel_sem-runtime.zip) · [Novidades](CHANGELOG.txt) · [Verificar o arquivo](SHA256.txt)
 
 Windows 10 e 11 de 64 bits. O programa funciona sem instalação e sem .NET. O uso requer [autorização escrita do titular](LICENSE).
 
-**Novidades da v2.0.8** — Janela compacta nas duas edições, confirmação de TLS e dados da sessão em **Atividade**.
+**Novidades da v2.0.9** — Atualização da biblioteca block-buffer para 0.12.3 nas duas edições. A tela e o procedimento de acesso permanecem iguais.
 
-![Console Remoto v2.0.8 na edição Completa com o servidor parado](telas/console-remoto-2.0.8.png)
+![Console Remoto v2.0.9 na edição Completa com o servidor parado](telas/console-remoto-2.0.9.png)
 
-[Ver a tela da edição Serial](telas/console-remoto-serial-2.0.8.png) · [Ver a opção Pinggy](telas/console-remoto-pinggy-2.0.8.png)
+[Ver a tela da edição Serial](telas/console-remoto-serial-2.0.9.png) · [Ver a opção Pinggy](telas/console-remoto-pinggy-2.0.9.png)
 
 ## Qual arquivo abrir?
 
