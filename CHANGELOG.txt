@@ -1,5 +1,5 @@
-Console Remoto v2.0.9 — 18/12/2026
+Console Remoto v2.0.10 — 18/12/2026
 
-Atualizamos a biblioteca block-buffer de 0.12.2 para 0.12.3 nas edições Completa e Serial. A tela e o procedimento de acesso permanecem iguais.
+O Pinggy volta a conectar. A tela foi reorganizada e a janela pode ser aumentada. Todo equipamento cadastrado fica liberado para o técnico, sem marcar. Nova opção Servidor bore próprio, ao lado de bore.pub, Pinggy e Central própria. Novo Ver tela para acompanhar a imagem que o técnico libera, como a área de trabalho remota (RDP).
 
 Extraia o ZIP em uma pasta nova. Abra ConsoleRemoto.exe para a edição completa ou ConsoleRemotoSerial.exe para usar apenas portas seriais.
