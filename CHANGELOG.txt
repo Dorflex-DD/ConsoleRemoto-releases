@@ -1,5 +1,5 @@
-Console Remoto v2.0.10 — 18/12/2026
+Console Remoto v2.0.11 — 18/12/2026
 
-O Pinggy volta a conectar. A tela foi reorganizada e a janela pode ser aumentada. Todo equipamento cadastrado fica liberado para o técnico, sem marcar. Nova opção Servidor bore próprio, ao lado de bore.pub, Pinggy e Central própria. Novo Ver tela para acompanhar a imagem que o técnico libera, como a área de trabalho remota (RDP).
+Tela medida em grade: margens, espaços e alturas iguais, campos e notas alinhados na mesma coluna e botões da lista com a mesma largura. Servidor bore próprio e Central própria viraram uma opção só, Servidor próprio, com a escolha bore ou Central ao lado do endereço. bore.pub e Pinggy continuam na lista. O Ver tela já funciona com o Liberar tela do TCPDesk 3.1.52.
 
 Extraia o ZIP em uma pasta nova. Abra ConsoleRemoto.exe para a edição completa ou ConsoleRemotoSerial.exe para usar apenas portas seriais.
