@@ -1,5 +1,8 @@
-Console Remoto v2.0.11 — 18/12/2026
+Console Remoto v2.0.12 — 20/12/2026
 
-Tela medida em grade: margens, espaços e alturas iguais, campos e notas alinhados na mesma coluna e botões da lista com a mesma largura. Servidor bore próprio e Central própria viraram uma opção só, Servidor próprio, com a escolha bore ou Central ao lado do endereço. bore.pub e Pinggy continuam na lista. O Ver tela já funciona com o Liberar tela do TCPDesk 3.1.52.
+• Com o TCPDesk 3.1.58, você pode autorizar reconexões da mesma sessão. Parar o servidor interrompe o acesso. Fechar o Console ou alterar os equipamentos revoga a autorização.
+• Durante o compartilhamento, o Console pede ao Windows para manter o computador acordado e avisa antes de um desligamento normal.
+• Ajuda > Sobre reúne o contato do autor, o LinkedIn, a consulta de atualização e o histórico de versões.
+• Biblioteca libc atualizada para 0.2.192.
 
-Extraia o ZIP em uma pasta nova. Abra ConsoleRemoto.exe para a edição completa ou ConsoleRemotoSerial.exe para usar apenas portas seriais.
+Extraia o ZIP em uma pasta nova. Abra ConsoleRemoto.exe para a edição Completa ou ConsoleRemotoSerial.exe para a edição Serial. A reconexão requer os dois aplicativos atualizados, TLS e o código de acesso.

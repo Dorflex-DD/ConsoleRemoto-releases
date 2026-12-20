@@ -1,10 +1,10 @@
 {
-  "versao": "2.0.11",
-  "data": "2026-12-18",
+  "versao": "2.0.12",
+  "data": "2026-12-20",
   "minima": "1.0.0",
-  "pacote": "ConsoleRemoto_v2.0.11_executavel_sem-runtime.zip",
-  "url": "https://github.com/Dorflex-DD/ConsoleRemoto-releases/releases/download/v2.0.11/ConsoleRemoto_v2.0.11_executavel_sem-runtime.zip",
-  "sha256": "13e4d37fdd557a8515db43da9deb37d03fd079ca1d317598f15402a13616a279",
-  "changelog": "https://github.com/Dorflex-DD/ConsoleRemoto-releases/releases/download/v2.0.11/CHANGELOG.txt",
-  "url_gitlab": "https://gitlab.com/fabioffg/ConsoleRemoto/-/releases/v2.0.11/downloads/ConsoleRemoto_v2.0.11_executavel_sem-runtime.zip"
+  "pacote": "ConsoleRemoto_v2.0.12_executavel_sem-runtime.zip",
+  "url": "https://github.com/Dorflex-DD/ConsoleRemoto-releases/releases/download/v2.0.12/ConsoleRemoto_v2.0.12_executavel_sem-runtime.zip",
+  "sha256": "0240222df84bb0a8fab2c13fe1976b4efc79778af14cc49413107b2a2d47b17d",
+  "changelog": "https://github.com/Dorflex-DD/ConsoleRemoto-releases/releases/download/v2.0.12/CHANGELOG.txt",
+  "url_gitlab": "https://gitlab.com/fabioffg/ConsoleRemoto/-/releases/v2.0.12/downloads/ConsoleRemoto_v2.0.12_executavel_sem-runtime.zip"
 }
